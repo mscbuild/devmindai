@@ -271,7 +271,7 @@ Copy-Item .env.example .env
 
 Open .env and configure:
 
-env
+~~~bash
 AI_PROVIDER=ollama
 AI_BASE_URL=http://host.docker.internal:11434/v1
 AI_MODEL=qwen2.5-coder:7b
@@ -281,6 +281,7 @@ DATA_DIR=/app/data
 MAX_UPLOAD_MB=50
 MAX_FILES=500
 MAX_CONTEXT_CHARS=60000
+~~~
 
 
 **4. Start Ollama**
