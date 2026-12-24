@@ -1,4 +1,4 @@
-## 🧠 DevMind AI 2.0
+                                              ## 🧠 DevMind AI 2.0
 <p align="center">
 Your AI-Powered Software Engineering Assistant
 
