@@ -1,8 +1,8 @@
-
+<p align="center">
 # DevMind AI 2.0
 
-<p align="center">
-  AI-powered software engineering workspace.
+ 
+AI-powered software engineering workspace.
 </p>
 
 <p align="center">
@@ -51,8 +51,8 @@ AI:
 Clone:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/devmind-ai.git
-cd devmind-ai
+git clone https://github.com/mscbuild/devmindai.git
+cd devmindai
 ```
 
 Configure:
