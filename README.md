@@ -1,4 +1,5 @@
-🧠 DevMind AI 2.0
+## 🧠 DevMind AI 2.0
+<p align="center">
 Your AI-Powered Software Engineering Assistant
 
 Understand code. Detect problems. Generate documentation. Improve architecture. Build better software.
@@ -8,6 +9,7 @@ DevMind AI is an open-source AI-powered developer toolkit designed to help devel
 Connect a GitHub repository, upload your source code, select an AI model, and let DevMind AI help you understand your codebase.
 
 Run AI locally with Ollama or connect to an OpenAI-compatible API. Your development workflow, your models, your control.
+</p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/version-2.0.0-8B5CF6?style=for-the-badge" alt="Version">
