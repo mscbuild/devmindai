@@ -28,82 +28,87 @@ Run AI locally with Ollama or connect to an OpenAI-compatible API. Your developm
 <a href="#-contributing">Contributing</a>
 </p>
 
-🚀 What is DevMind AI?
+## 🚀 What is DevMind AI?
 
 Software projects become increasingly difficult to understand and maintain as they grow.
 
 Developers spend hours exploring unfamiliar repositories, writing documentation, debugging errors, creating tests, and reviewing architecture.
 
-DevMind AI brings these workflows together in one intelligent workspace.
+# DevMind AI brings these workflows together in one intelligent workspace.
 
 It combines a modern web dashboard, a Python backend, source-code scanning, and configurable AI providers to help developers work more efficiently.
 
-The vision
+# The vision
 
 Create an open-source AI engineering platform that makes advanced software analysis accessible to every developer — without forcing them to depend on a single AI provider or cloud service.
 
-✨ Features
-🔍 Intelligent Code Analysis
+## ✨ Features
+# 🔍 Intelligent Code Analysis
 
 Analyze existing repositories and get AI-generated insights about:
 
-Code quality and maintainability.
-Potential bugs and problematic patterns.
-Performance bottlenecks.
-Security concerns.
-Code organization.
-Recommended improvements.
+- Code quality and maintainability.
+- Potential bugs and problematic patterns.
+- Performance bottlenecks.
+- Security concerns.
+- Code organization.
+- Recommended improvements.
 
 Analysis results can reference source files and provide explanations for identified issues.
 
-📚 Automatic Documentation Generation
+# 📚 Automatic Documentation Generation
 
 Generate structured Markdown documentation for your projects.
 
-Project overview.
-Feature descriptions.
-Installation instructions.
-Configuration guides.
-Usage examples.
-Architecture explanations.
-🧪 AI Test Generator
+- Project overview.
+- Feature descriptions.
+- Installation instructions.
+- Configuration guides.
+- Usage examples.
+- Architecture explanations.
+  
+# 🧪 AI Test Generator
 
 Accelerate test development with AI-generated test suggestions.
 
-Test scenarios.
-Edge cases.
-Expected results.
-Python pytest examples.
-Recommendations for missing test coverage.
-🏗️ Architecture Intelligence
+- Test scenarios.
+- Edge cases.
+- Expected results.
+- Python pytest examples.
+- Recommendations for missing test coverage.
+  
+# 🏗️ Architecture Intelligence
 
 Understand the structure of unfamiliar software projects.
 
-Identify project components.
-Explore source-file organization.
-Review dependencies and separation of concerns.
-Discover potential architectural weaknesses.
-Get recommendations for better maintainability.
-🐛 Error Explanation
+- Identify project components.
+- Explore source-file organization.
+- Review dependencies and separation of concerns.
+- Discover potential architectural weaknesses.
+- Get recommendations for better maintainability.
+  
+# 🐛 Error Explanation
 
 Paste an error message and let AI investigate it using the available project context.
 
 Receive:
 
-Error explanations.
-Possible root causes.
-Relevant source files.
-Debugging suggestions.
-Potential solutions.
-🔗 GitHub Repository Import
+- Error explanations.
+- Possible root causes.
+- Relevant source files.
+- Debugging suggestions.
+- Potential solutions.
+  
+# 🔗 GitHub Repository Import
 
 Import public GitHub repositories directly into your workspace.
 
-Repository URL import.
-Source-code extraction.
-Automatic project registration.
-Repository analysis.
-🤖 Multiple AI Providers
+- Repository URL import.
+- Source-code extraction.
+- Automatic project registration.
+- Repository analysis.
+  
+# 🤖 Multiple AI Providers
 
 Choose the AI infrastructure that works best for your environment.
 
@@ -114,16 +119,17 @@ Custom model endpoints	Configure compatible API endpoints
 
 You control the provider, model, and connection settings.
 
-🌙 Modern Developer Dashboard
+# 🌙 Modern Developer Dashboard
 
 A dark-themed web interface designed for everyday development workflows.
 
-Project management.
-AI analysis workspace.
-Generated reports.
-AI provider settings.
-Responsive layout.
-🖥️ Screenshots
+- Project management.
+- AI analysis workspace.
+- Generated reports.
+- AI provider settings.
+- Responsive layout.
+
+# 🖥️ Screenshots
 
 Add actual application screenshots here as the interface develops.
 
@@ -131,29 +137,31 @@ Dashboard	Project Management
 docs/screenshots/dashboard.png	docs/screenshots/projects.png
 AI Analysis	Settings
 docs/screenshots/analysis.png	docs/screenshots/settings.png
-🛠️ Technology Stack
-Frontend
-Next.js 15
-React 19
-TypeScript
-Tailwind CSS
-Lucide Icons
-React Markdown
-Backend
-Python 3.12
-FastAPI
-Pydantic
-HTTPX
-SQLite
-AI Infrastructure
-Ollama
-OpenAI-compatible Chat Completions API
-Configurable AI models
-Deployment
-Docker
-Docker Compose
-Local development environment
-🏗️ Architecture
+
+# 🛠️ Technology Stack
+*Frontend*
+- Next.js 15
+- React 19
+- TypeScript
+- Tailwind CSS
+- Lucide Icons
+- React Markdown
+*Backend*
+- Python 3.12
+- FastAPI
+- Pydantic
+- HTTPX
+- SQLite
+*AI Infrastructure*
+- Ollama
+- OpenAI-compatible Chat Completions API
+- Configurable AI models
+*Deployment*
+- Docker
+- Docker Compose
+- Local development environment
+  
+# 🏗️ Architecture
 text
                   DEVMIND AI 2.0
                         |
@@ -214,7 +222,7 @@ devmind-ai/
 ├── .gitignore
 └── README.md
 
-📋 Requirements
+# 📋 Requirements
 
 Before installing DevMind AI, make sure you have:
 
@@ -228,20 +236,20 @@ Ollama	Optional
 
 An AI provider must be configured before running AI analysis.
 
-⚡ Installation
-Option 1 — Docker Installation (Recommended)
+# ⚡ Installation
+**Option 1 — Docker Installation (Recommended)**
 
 The easiest way to start the application.
 
-1. Clone the repository
+**1. Clone the repository**
 
 bash
-git clone https://github.com/YOUR_USERNAME/devmind-ai.git
+git clone https://github.com/mscbuild/devmindai.git
 
-cd devmind-ai
+cd devmindai
 
 
-2. Create environment configuration
+**2. Create environment configuration**
 
 Linux/macOS:
 
@@ -255,7 +263,7 @@ powershell
 Copy-Item .env.example .env
 
 
-3. Configure your AI provider
+**3. Configure your AI provider**
 
 Open .env and configure:
 
@@ -271,7 +279,7 @@ MAX_FILES=500
 MAX_CONTEXT_CHARS=60000
 
 
-4. Start Ollama
+**4. Start Ollama**
 
 Install Ollama from:
 
@@ -285,13 +293,13 @@ ollama pull qwen2.5-coder:7b
 
 Make sure Ollama is running and accessible from Docker.
 
-5. Build and launch
+**5. Build and launch**
 
 bash
 docker compose up --build -d
 
 
-6. Open DevMind AI
+**6. Open DevMind AI**
 
 Service	URL
 Web Dashboard	http://localhost:3000
@@ -304,17 +312,17 @@ To stop:
 bash
 docker compose down
 
-Option 2 — Manual Installation
+## Option 2 — Manual Installation
 
 Run frontend and backend independently.
 
-Step 1. Clone the repository
+**Step 1. Clone the repository**
 bash
-git clone https://github.com/YOUR_USERNAME/devmind-ai.git
+git clone https://github.com/mscbuild/devmindai.git
 
-cd devmind-ai
+cd devmindai
 
-Step 2. Configure Backend
+**Step 2. Configure Backend**
 bash
 cd backend
 
@@ -355,7 +363,7 @@ Backend will be available at:
 
 http://localhost:8000
 
-Step 3. Configure Frontend
+**Step 3. Configure Frontend**
 
 Open a second terminal:
 
@@ -385,8 +393,8 @@ Frontend will be available at:
 
 http://localhost:3000
 
-🤖 AI Configuration
-Using Ollama (Local AI)
+## 🤖 AI Configuration
+**Using Ollama (Local AI)**
 
 Ollama allows you to run compatible language models locally.
 
@@ -417,7 +425,7 @@ AI_BASE_URL=http://host.docker.internal:11434/v1
 
 The exact model and available resources depend on your hardware.
 
-Using an OpenAI-Compatible API
+**Using an OpenAI-Compatible API**
 
 Configure a compatible provider:
 
@@ -430,9 +438,9 @@ AI_API_KEY=YOUR_API_KEY
 
 Use a provider that implements the Chat Completions API.
 
-Security: Never commit API keys to GitHub. Keep secrets in environment variables and use protected server-side configuration.
+**Security:** Never commit API keys to GitHub. Keep secrets in environment variables and use protected server-side configuration.
 
-🔌 API
+## 🔌 API
 
 DevMind AI exposes a REST API through FastAPI.
 
@@ -441,80 +449,81 @@ Method	Endpoint	Description
 GET	/api/projects	List projects
 POST	/api/projects/github	Import GitHub repository
 POST	/api/projects/upload	Upload ZIP archive
-AI Analysis
+## AI Analysis
 Method	Endpoint	Description
 POST	/api/analysis	Analyze project
 POST	/api/explain	Explain an error
 GET	/api/reports/{project_id}	Get project reports
-Settings
+## Settings
 Method	Endpoint	Description
 GET	/api/settings	Get AI settings
 PUT	/api/settings	Update AI settings
 POST	/api/settings/test	Test AI connection
 
-Interactive API documentation:
+# Interactive API documentation:
 
 http://localhost:8000/docs
 
-🔐 Security & Privacy
+## 🔐 Security & Privacy
 
 DevMind AI is designed with local-first development in mind.
 
 Important security considerations:
 
-Local Ollama models can reduce the need to transmit source code to external AI providers.
-Remote AI providers may receive code context sent for analysis.
-API keys should never be committed to source control.
-Uploaded repositories should be treated as untrusted input.
-Production deployments should implement authentication and access control.
-Repository scanning should use resource limits and isolated storage.
-AI-generated code and recommendations must be reviewed before use.
+- Local Ollama models can reduce the need to transmit source code to external AI providers.
+- Remote AI providers may receive code context sent for analysis.
+- API keys should never be committed to source control.
+- Uploaded repositories should be treated as untrusted input.
+- Production deployments should implement authentication and access control.
+- Repository scanning should use resource limits and isolated storage.
+- AI-generated code and recommendations must be reviewed before use.
 
 DevMind AI does not execute generated code or tests automatically in its current implementation.
 
-🗺️ Roadmap
+## 🗺️ Roadmap
 
 The following roadmap describes planned development, not features already completed.
 
-Version 2.x
-Modern Next.js dashboard foundation
-FastAPI backend foundation
-GitHub import endpoint
-ZIP upload endpoint
-Ollama integration
-OpenAI-compatible API integration
-AI code analysis
-Documentation generation
-Test generation suggestions
-Architecture review
-Version 2.1
-Improved repository indexing
-Better code context retrieval
-Analysis history interface
-Export reports as Markdown
-More detailed project statistics
-Improved security and authentication
-Version 3.0
-AI Pull Request Reviewer
-GitHub integration and webhooks
-Interactive architecture diagrams
-VS Code extension
-Multi-agent development workflows
-AI-assisted code modifications
-Team workspaces
-Advanced repository search
-🤝 Contributing
+**Version 2.x**
+- Modern Next.js dashboard foundation
+- FastAPI backend foundation
+- GitHub import endpoint
+- ZIP upload endpoint
+- Ollama integration
+- OpenAI-compatible API integration
+- AI code analysis
+- Documentation generation
+- Test generation suggestions
+- Architecture review
+**Version 2.1**
+- Improved repository indexing
+- Better code context retrieval
+- Analysis history interface
+- Export reports as Markdown
+- More detailed project statistics
+- Improved security and authentication
+**Version 3.0**
+- AI Pull Request Reviewer
+- GitHub integration and webhooks
+- Interactive architecture diagrams
+- VS Code extension
+- Multi-agent development workflows
+- AI-assisted code modifications
+- Team workspaces
+- Advanced repository search
+
+## 🤝 Contributing
 
 Contributions are welcome!
 
 Whether you want to fix a bug, improve the UI, add a new AI provider, or introduce a new analysis feature, your contribution can help make DevMind AI better.
 
-How to contribute
-Fork the repository.
-Create a feature branch.
-Implement your changes.
-Test your implementation.
-Submit a Pull Request.
+**How to contribute**
+1.Fork the repository.
+2.Create a feature branch.
+3.Implement your changes.
+4.Test your implementation.
+5.Submit a Pull Request.
 
 Example:
 
@@ -530,7 +539,7 @@ git push origin feature/my-feature
 
 Please include a clear description of your changes in Pull Requests.
 
-💡 Why DevMind AI?
+## 💡 Why DevMind AI?
 Traditional Workflow	With DevMind AI
 Manually explore repositories	AI-assisted code understanding
 Write documentation manually	AI-generated documentation
@@ -543,29 +552,29 @@ The goal is not to replace developers.
 
 The goal is to give developers better tools, better insights, and more control over their development workflow.
 
-📜 License
+## 📜 License
 
 DevMind AI is released under the MIT License.
 
 See LICENSE for details.
 
-⭐ Support the Project
+## ⭐ Support the Project
 
 If you find DevMind AI useful:
 
-Give the repository a ⭐ Star.
-Report bugs through GitHub Issues.
-Suggest new features.
-Share the project with other developers.
-Contribute improvements.
+- Give the repository a ⭐ Star.
+- Report bugs through GitHub Issues.
+- Suggest new features.
+- Share the project with other developers.
+- Contribute improvements.
 
 Every contribution helps the project grow.
 
 <p align="center">
 
-🧠 DevMind AI 2.0
+## 🧠 DevMind AI 2.0
 
-Think Smarter. Code Better. Build Faster.
+**Think Smarter. Code Better. Build Faster.**
 
 Open Source • AI Powered • Developer Focused
 
