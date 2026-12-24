@@ -309,10 +309,11 @@ docker compose up --build -d
 **6. Open DevMind AI**
 
 Service	URL
-Web Dashboard	http://localhost:3000
-Backend API	http://localhost:8000
-API Documentation	http://localhost:8000/docs
-Health Check	http://localhost:8000/health
+
+- Web Dashboard	http://localhost:3000
+- Backend API	http://localhost:8000
+- API Documentation	http://localhost:8000/docs
+- Health Check	http://localhost:8000/health
 
 To stop:
 
