@@ -8,7 +8,7 @@ Whether you want to fix a bug, improve documentation, add an AI provider, or int
 
 Our goal is to build an open-source AI-powered developer toolkit that makes software engineering smarter, easier, and more accessible.
 
-##📌 Table of Contents
+## 📌 Table of Contents
 - Code of Conduct
 - How to Contribute
 - Development Setup
@@ -149,107 +149,44 @@ http://localhost:8000
 
 ## Step 4. Set Up the Frontend
 Open another terminal:
-
-
-
-
-
-
-
-
-
-
-Step 3. Set Up the Backend
-bash
-cd backend
-
-python -m venv .venv
-
-
-Activate the environment.
-
-Linux/macOS:
-
-bash
-source .venv/bin/activate
-
-
-Windows:
-
-powershell
-.venv\Scripts\Activate.ps1
-
-
-Install dependencies:
-
-bash
-pip install -r requirements.txt
-
-
-Start the backend:
-
-bash
-uvicorn app.main:app --reload
-
-
-Backend:
-
-http://localhost:8000
-
-Step 4. Set Up the Frontend
-
-Open another terminal:
-
-bash
+~~~bash
 cd frontend
-
 npm install
-
-
+~~~
 Create .env.local:
-
-env
+~~~bash
 NEXT_PUBLIC_API_URL=http://localhost:8000
-
-
+~~~
 Start the development server:
-
-bash
+~~~bash
 npm run dev
-
-
+~~~
 Frontend:
 
 http://localhost:3000
 
-Step 5. Configure AI
-
+## Step 5. Configure AI
 For local AI development, install Ollama:
 
 https://ollama.com
 
 Download a coding model:
-
-bash
+~~~bash
 ollama pull qwen2.5-coder:7b
-
-
+~~~
 Configure the backend .env file:
-
-env
+~~~bash
 AI_PROVIDER=ollama
 AI_BASE_URL=http://localhost:11434/v1
 AI_MODEL=qwen2.5-coder:7b
 AI_API_KEY=local
-
-
+~~~
 You can also use an OpenAI-compatible provider.
 
-📁 Project Structure
+## 📁 Project Structure
 
 Please keep new files organized according to the existing architecture.
-
-text
+~~~bash
 devmind-ai/
 │
 ├── frontend/
@@ -274,11 +211,10 @@ devmind-ai/
 ├── CONTRIBUTING.md
 ├── LICENSE
 └── docker-compose.yml
-
-
+~~~
 Avoid introducing unnecessary dependencies or duplicating existing functionality.
 
-🌿 Branch Naming
+## 🌿 Branch Naming
 
 Use descriptive branch names.
 
@@ -293,33 +229,27 @@ test/	Tests
 security/	Security improvements
 
 Examples:
-
-bash
+~~~bash
 feature/github-integration
 feature/new-ai-provider
 fix/repository-scanner
 docs/installation-guide
 refactor/backend-analyzer
 test/api-endpoints
-
-
+~~~
 Create a branch before making changes:
-
-bash
+~~~bash
 git checkout -b feature/my-feature
+~~~
 
-📝 Commit Message Convention
-
+## 📝 Commit Message Convention
 We recommend using Conventional Commits.
 
 Format:
-
-text
+~~~bash
 <type>: <description>
-
-
+~~~
 Supported types:
-
 Type	Description
 feat	New feature
 fix	Bug fix
@@ -332,8 +262,7 @@ security	Security improvements
 chore	Maintenance
 
 Examples:
-
-bash
+~~~bash
 git commit -m "feat: add GitHub repository import"
 
 git commit -m "fix: handle invalid ZIP archives"
@@ -341,65 +270,64 @@ git commit -m "fix: handle invalid ZIP archives"
 git commit -m "docs: improve installation guide"
 
 git commit -m "refactor: improve AI analyzer"
-
-
+~~~
 Write clear and meaningful commit messages.
 
-🔄 Pull Request Guidelines
+## 🔄 Pull Request Guidelines
 
 Before submitting a Pull Request:
 
-Make sure your changes are focused.
-Follow the existing project architecture.
-Test your changes locally.
-Update documentation when necessary.
-Remove temporary files and debugging code.
-Never commit API keys, passwords, or private data.
-Explain any new dependencies.
-Pull Request Process
-Fork the repository.
-Create a feature branch.
-Implement your changes.
-Run relevant checks.
-Commit your changes.
-Push your branch.
-Open a Pull Request against the main branch.
+- Make sure your changes are focused.
+- Follow the existing project architecture.
+- Test your changes locally.
+- Update documentation when necessary.
+- Remove temporary files and debugging code.
+- Never commit API keys, passwords, or private data.
+- Explain any new dependencies.
+
+# Pull Request Process
+1.Fork the repository.
+2.Create a feature branch.
+3.Implement your changes.
+4.Run relevant checks.
+5.Commit your changes.
+6.Push your branch.
+7.Open a Pull Request against the main branch.
 
 Push your branch:
-
-bash
+~~~bash
 git add .
 
 git commit -m "feat: describe your contribution"
 
 git push origin feature/my-feature
-
-Pull Request Description
+~~~
+# Pull Request Description
 
 Please include:
 
-What was changed?
-Why was the change needed?
-How can it be tested?
-Are there any breaking changes?
-Are screenshots available for UI changes?
-
+- What was changed?
+- Why was the change needed?
+- How can it be tested?
+- Are there any breaking changes?
+- Are screenshots available for UI changes?
 Keep Pull Requests focused and easy to review.
 
-💻 Code Guidelines
+## 💻 Code Guidelines
+
 Python / FastAPI
-Follow PEP 8 conventions.
-Use type hints where appropriate.
-Prefer clear function and variable names.
-Use Pydantic for request validation.
-Handle exceptions explicitly.
-Keep API routes organized.
-Avoid unnecessary blocking operations in async endpoints.
-Never expose secrets in API responses.
+
+- Follow PEP 8 conventions.
+- Use type hints where appropriate.
+- Prefer clear function and variable names.
+- Use Pydantic for request validation.
+- Handle exceptions explicitly.
+- Keep API routes organized.
+- Avoid unnecessary blocking operations in async endpoints.
+- Never expose secrets in API responses.
 
 Example:
-
-python
+~~~bash
 async def analyze_repository(
     project_path: str
 ) -> dict:
@@ -414,19 +342,20 @@ async def analyze_repository(
     """
     # Implementation
     return {}
+~~~
 
-TypeScript / Next.js
+# TypeScript / Next.js
+
 Use TypeScript strict mode.
-Prefer functional React components.
-Use reusable components.
-Keep API requests in the appropriate library modules.
-Handle loading and error states.
-Follow accessible UI practices.
-Avoid unnecessary client-side dependencies.
 
+- Prefer functional React components.
+- Use reusable components.
+- Keep API requests in the appropriate library modules.
+- Handle loading and error states.
+- Follow accessible UI practices.
+- Avoid unnecessary client-side dependencies.
 Example:
-
-tsx
+~~~bash
 interface Project {
   id: string;
   name: string;
@@ -445,66 +374,58 @@ export default function ProjectCard({
     </div>
   );
 }
+~~~
 
-AI Integration Guidelines
+# AI Integration Guidelines
 
 When contributing to AI functionality:
 
-Support configurable model providers where practical.
-Avoid hardcoding API credentials.
-Handle API timeouts and failures.
-Validate external responses.
-Treat repository contents as untrusted input.
-Avoid claiming that generated code has been tested unless it actually has.
-Make AI-generated recommendations understandable and reviewable.
-🧪 Testing
+- Support configurable model providers where practical.
+- Avoid hardcoding API credentials.
+- Handle API timeouts and failures.
+- Validate external responses.
+- Treat repository contents as untrusted input.
+- Avoid claiming that generated code has been tested unless it actually has.
+- Make AI-generated recommendations understandable and reviewable.
+
+## 🧪 Testing
 
 All contributions should be tested before submission.
 
-Backend
-
+# Backend
 Run:
-
-bash
+~~~bash
 cd backend
 
 python -m compileall app
-
-
+~~~
 For API and unit tests, we welcome pytest-based test coverage.
-
-bash
+~~~bash
 pip install pytest httpx
 
 pytest
-
-Frontend
-
+~~~
+# Frontend
 Run:
-
-bash
+~~bash
 cd frontend
 
 npm run build
-
-
+~~~
 Run lint checks:
-
-bash
+~~~bash
 npm run lint
-
-
+~~~
 Please include tests for new functionality whenever practical.
 
 Do not submit changes that knowingly break existing functionality.
 
-🐛 Reporting Bugs
+## 🐛 Reporting Bugs
 
 Use GitHub Issues to report bugs.
 
 A useful bug report should include:
-
-text
+~~~bash
 Title:
 [BUG] Short description
 
@@ -527,25 +448,25 @@ Expected behavior:
 Actual behavior:
 
 Logs / Screenshots:
-
+~~~
 
 Please search existing issues before opening a duplicate report.
 
-💡 Suggesting Features
+## 💡 Suggesting Features
 
 We welcome ideas that improve the developer experience.
 
 When proposing a feature, explain:
 
-What problem does it solve?
-Who would benefit from it?
-How should it work?
-Are there existing alternatives?
-Does it require new dependencies or external services?
+1.What problem does it solve?
+2.Who would benefit from it?
+3.How should it work?
+4.Are there existing alternatives?
+5.Does it require new dependencies or external services?
 
 Major architectural changes should be discussed before implementation.
 
-🔐 Security
+## 🔐 Security
 
 If you discover a security vulnerability, please do not publish exploit details in a public GitHub Issue.
 
@@ -553,62 +474,65 @@ Report it privately through the repository's configured GitHub Security Advisori
 
 Never include:
 
-API keys.
-Passwords.
-Authentication tokens.
-Private repository contents.
-Personal information.
+- API keys.
+- Passwords.
+- Authentication tokens.
+- Private repository contents.
+- Personal information.
 
 Security-related contributions are especially appreciated.
 
-🧭 Contribution Priorities
+## 🧭 Contribution Priorities
 
 The following areas are particularly valuable.
 
-High Priority
-Repository scanning improvements.
-Better AI context management.
-Security hardening.
-Automated testing.
-Improved GitHub integration.
-Documentation improvements.
-Medium Priority
-Additional AI providers.
-Architecture visualization.
-Analysis report export.
-Improved dashboard UX.
-Performance optimization.
-Future Development
-VS Code extension.
-AI Pull Request reviewer.
-Team collaboration.
-Advanced code search.
-AI-assisted code modifications.
-🌟 Recognition
+- High Priority
+- Repository scanning improvements.
+- Better AI context management.
+- Security hardening.
+- Automated testing.
+- Improved GitHub integration.
+- Documentation improvements.
+- Medium Priority
+- Additional AI providers.
+- Architecture visualization.
+- Analysis report export.
+- Improved dashboard UX.
+- Performance optimization.
+- Future Development
+- VS Code extension.
+- AI Pull Request reviewer.
+- Team collaboration.
+- Advanced code search.
+- AI-assisted code modifications.
+  
+## 🌟 Recognition
 
 We appreciate every contributor.
 
 Contributors may be recognized in:
 
-GitHub contributor statistics.
-Release notes.
-Project documentation.
-Community acknowledgements.
+- GitHub contributor statistics.
+- Release notes.
+- Project documentation.
+- Community acknowledgements.
 
 Thank you for helping make DevMind AI better!
 
-№№📬 Community
+## 📬 Community
+
 GitHub Issues: Report bugs and discuss improvements.
 GitHub Pull Requests: Submit code contributions.
 GitHub Discussions: Share ideas and ask questions, if enabled.
 
 Repository:
-
-https://github.com/YOUR_USERNAME/devmindai
+~~~bash
+https://github.com/mscbuild/devmindai
+~~~
 
 <p align="center">
 
-🧠 DevMind AI
+## 🧠 DevMind AI
 
 Think Smarter. Code Better. Build Faster.
 
