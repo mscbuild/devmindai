@@ -148,6 +148,7 @@ Backend:
 http://localhost:8000
 
 ## Step 4. Set Up the Frontend
+
 Open another terminal:
 ~~~bash
 cd frontend
@@ -396,20 +397,21 @@ All contributions should be tested before submission.
 Run:
 ~~~bash
 cd backend
-
 python -m compileall app
 ~~~
+
 For API and unit tests, we welcome pytest-based test coverage.
+
 ~~~bash
 pip install pytest httpx
-
 pytest
 ~~~
+
 # Frontend
+
 Run:
 ~~bash
 cd frontend
-
 npm run build
 ~~~
 Run lint checks:
