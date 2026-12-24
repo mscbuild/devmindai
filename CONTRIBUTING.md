@@ -394,6 +394,7 @@ When contributing to AI functionality:
 All contributions should be tested before submission.
 
 # Backend
+
 Run:
 ~~~bash
 cd backend
@@ -410,14 +411,17 @@ pytest
 # Frontend
 
 Run:
+
 ~~bash
 cd frontend
 npm run build
 ~~~
 Run lint checks:
+
 ~~~bash
 npm run lint
 ~~~
+
 Please include tests for new functionality whenever practical.
 
 Do not submit changes that knowingly break existing functionality.
