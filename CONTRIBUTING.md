@@ -411,8 +411,7 @@ pytest
 # Frontend
 
 Run:
-
-~~bash
+~~~bash
 cd frontend
 npm run build
 ~~~
