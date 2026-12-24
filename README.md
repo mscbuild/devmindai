@@ -133,12 +133,10 @@ A dark-themed web interface designed for everyday development workflows.
 
 # 🖥️ Screenshots
 
-Add actual application screenshots here as the interface develops.
-
 Dashboard	Project Management
-docs/screenshots/dashboard.png	docs/screenshots/projects.png
+ 
 AI Analysis	Settings
-docs/screenshots/analysis.png	docs/screenshots/settings.png
+ 
 
 # 🛠️ Technology Stack
 *Frontend*
