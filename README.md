@@ -1,6 +1,4 @@
-<p align="center">
- <h2>DevMind AI 2.0</h2>
-</p>
+## DevMind AI 2.0
 <p align="center">
 AI-powered software engineering workspace.
 </p>
