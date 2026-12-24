@@ -22,8 +22,8 @@ software projects using AI.
 Clone the repository:
 
 ```bash
-git clone https://github.com/mscbuild/DevMind-AI.git
-cd DevMind-AI
+git clone https://github.com/mscbuild/devmindai.git
+cd devmindai
 
 ```
 
