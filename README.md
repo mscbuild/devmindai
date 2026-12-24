@@ -1,113 +1,124 @@
 
-# DevMind AI 🚀
+# DevMind AI 2.0
 
-### Your AI-powered software engineering assistant.
+<p align="center">
+  AI-powered software engineering workspace.
+</p>
 
-DevMind AI is an open-source toolkit that helps
-developers understand, analyze, test and improve
-software projects using AI.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.12-blue">
+  <img src="https://img.shields.io/badge/Next.js-15-black">
+  <img src="https://img.shields.io/badge/FastAPI-Backend-green">
+  <img src="https://img.shields.io/badge/License-MIT-purple">
+</p>
 
-## ✨ Features
+## About
 
-- 🔍 Intelligent code analysis
-- 📚 Automatic documentation generation
-- 🧪 AI-powered test generation
-- 🐛 Error and traceback explanation
-- 🏗️ Architecture recommendations
-- 🖥️ Local AI support with Ollama
-- 🔌 OpenAI-compatible API support
+DevMind AI is an open-source developer toolkit
+that helps software engineers understand and
+improve their codebases using AI.
 
-## 🚀 Installation
+## Features
 
-Clone the repository:
+- AI code analysis
+- GitHub repository import
+- ZIP project upload
+- Documentation generation
+- Automated test suggestions
+- Architecture review
+- Error explanation
+- Ollama integration
+- OpenAI-compatible API
+
+## Tech Stack
+
+Frontend:
+- Next.js
+- TypeScript
+- Tailwind CSS
+
+Backend:
+- Python
+- FastAPI
+- SQLite
+
+AI:
+- Ollama
+- OpenAI-compatible providers
+
+## Quick Start
+
+Clone:
 
 ```bash
-git clone https://github.com/mscbuild/devmindai.git
-cd devmindai
-
-```
-
-Install:
-
-```bash
-pip install -e .
-```
-
-## 🤖 Configure AI
-
-Start Ollama and download a coding model:
-
-```bash
-ollama pull qwen2.5-coder:7b
+git clone https://github.com/YOUR_USERNAME/devmind-ai.git
+cd devmind-ai
 ```
 
 Configure:
 
 ```bash
-export DEVMIND_BASE_URL=http://localhost:11434/v1
-export DEVMIND_MODEL=qwen2.5-coder:7b
+cp .env.example .env
 ```
 
-## 💻 Usage
-
-Analyze a project:
+Start Ollama locally and download a model:
 
 ```bash
-devmind analyze ./my-project
+ollama pull qwen2.5-coder:7b
 ```
 
-Generate documentation:
+Start application:
 
 ```bash
-devmind docs ./my-project --output README.generated.md
+docker compose up --build
 ```
 
-Generate test suggestions:
+Open:
+
+- Frontend: http://localhost:3000
+- Backend: http://localhost:8000
+- API documentation: http://localhost:8000/docs
+
+## Local Development
+
+Backend:
 
 ```bash
-devmind tests ./my-project
+cd backend
+pip install -r requirements.txt
+uvicorn app.main:app --reload
 ```
 
-Review architecture:
+Frontend:
 
 ```bash
-devmind architecture ./my-project
+cd frontend
+npm install
+npm run dev
 ```
 
-Explain an error:
+## Roadmap
 
-```bash
-devmind explain ./my-project \
-  --input "Paste your traceback here"
-```
-
-## 🔐 Privacy
-
-Local models can process code without sending
-it to an external AI provider.
-
-Remote providers may receive source code.
-Review your configuration before use.
-
-## 🛣️ Roadmap
-
-- [x] Initial CLI
-- [x] Project scanner
-- [x] AI provider integration
+- [x] FastAPI foundation
+- [x] Next.js dashboard
+- [x] AI integration
+- [x] GitHub import
+- [x] ZIP upload
 - [x] Code analysis
 - [x] Documentation generation
-- [ ] Web dashboard
+- [x] Test suggestions
 - [ ] VS Code extension
-- [ ] Multiple AI providers
-- [ ] GitHub integration
-- [ ] RAG-based code search
-- [ ] Automated test execution
+- [ ] Pull request reviews
+- [ ] Repository indexing
+- [ ] Multi-user authentication
+- [ ] Team workspace
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome!
 
-## 📄 License
+## License
 
-MIT License
+MIT
+
 
