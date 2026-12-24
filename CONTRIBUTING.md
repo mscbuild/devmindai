@@ -1,3 +1,7 @@
+[repo]: https://github.com/mscbuild/devmindai/
+ 
+<div align="center">
+ 
 ## 🤝 Contributing to DevMind AI
 
 First of all, thank you for considering contributing to DevMind AI!
@@ -7,6 +11,7 @@ We welcome contributions from developers, designers, testers, technical writers,
 Whether you want to fix a bug, improve documentation, add an AI provider, or introduce a new feature, every contribution matters.
 
 Our goal is to build an open-source AI-powered developer toolkit that makes software engineering smarter, easier, and more accessible.
+</div>
 
 ## 📌 Table of Contents
 - Code of Conduct
