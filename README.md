@@ -77,6 +77,21 @@ Open:
 - Backend: http://localhost:8000
 - API documentation: http://localhost:8000/docs
 
+## Running locally without Docker
+~~~bash
+cd devmind-ai/backend
+python -m venv .venv
+
+# Linux/macOS
+source .venv/bin/activate
+
+# Windows:
+# .venv\Scripts\Activate.ps1
+
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+~~~
+
 ## Local Development
 
 Backend:
@@ -90,7 +105,7 @@ uvicorn app.main:app --reload
 Frontend:
 
 ```bash
-cd frontend
+cd devmind-ai/frontend
 npm install
 npm run dev
 ```
