@@ -162,7 +162,7 @@ docs/screenshots/analysis.png	docs/screenshots/settings.png
 - Local development environment
   
 # 🏗️ Architecture
-text
+~~~bash
                   DEVMIND AI 2.0
                         |
           +-------------+-------------+
@@ -181,9 +181,10 @@ text
                     Files        |         |
                               Ollama   OpenAI
                               Local    Compatible
+~~~                              
 
 Project Structure
-text
+~~~bash
 devmind-ai/
 │
 ├── frontend/
@@ -221,6 +222,7 @@ devmind-ai/
 ├── .env.example
 ├── .gitignore
 └── README.md
+~~~
 
 # 📋 Requirements
 
@@ -243,24 +245,26 @@ The easiest way to start the application.
 
 **1. Clone the repository**
 
-bash
+~~~bash
 git clone https://github.com/mscbuild/devmindai.git
 
 cd devmindai
-
+~~~
 
 **2. Create environment configuration**
 
 Linux/macOS:
 
-bash
+~~~bash
 cp .env.example .env
+~~~
 
 
 Windows PowerShell:
 
-powershell
+~~~bash
 Copy-Item .env.example .env
+~~~
 
 
 **3. Configure your AI provider**
@@ -287,16 +291,18 @@ https://ollama.com/download
 
 Download the model:
 
-bash
+~~~bash
 ollama pull qwen2.5-coder:7b
+~~~
 
 
 Make sure Ollama is running and accessible from Docker.
 
 **5. Build and launch**
 
-bash
+~~~bash
 docker compose up --build -d
+~~~
 
 
 **6. Open DevMind AI**
@@ -309,54 +315,62 @@ Health Check	http://localhost:8000/health
 
 To stop:
 
-bash
+~~~bash
 docker compose down
+~~~
 
 ## Option 2 — Manual Installation
 
 Run frontend and backend independently.
 
 **Step 1. Clone the repository**
-bash
+~~~bash
 git clone https://github.com/mscbuild/devmindai.git
 
 cd devmindai
+~~~
 
 **Step 2. Configure Backend**
-bash
+~~~bash
 cd backend
+~~~
 
 
 Create a Python virtual environment:
 
-bash
+~~~bash
 python -m venv .venv
+~~~
 
 
 Activate it.
 
 Linux/macOS:
 
-bash
+~~~bash
 source .venv/bin/activate
+~~~
 
 
 Windows PowerShell:
 
-powershell
+~~~bash
 .venv\Scripts\Activate.ps1
+~~~
 
 
 Install dependencies:
 
-bash
+~~~bash
 pip install -r requirements.txt
+~~~
 
 
 Start the API:
 
-bash
+~~~bash
 uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+~~~
 
 
 Backend will be available at:
@@ -367,26 +381,30 @@ http://localhost:8000
 
 Open a second terminal:
 
-bash
+~~~bash
 cd devmind-ai/frontend
+~~~
 
 
 Install packages:
 
-bash
+~~~bash
 npm install
+~~~
 
 
 Create .env.local:
 
-env
+~~~bash
 NEXT_PUBLIC_API_URL=http://localhost:8000
+~~~
 
 
 Start development server:
 
-bash
+~~~bash
 npm run dev
+~~~
 
 
 Frontend will be available at:
@@ -404,23 +422,26 @@ https://ollama.com
 
 Download a coding model:
 
-bash
+~~~bash
 ollama pull qwen2.5-coder:7b
+~~~
 
 
 Configure:
 
-env
+~~~bash
 AI_PROVIDER=ollama
 AI_BASE_URL=http://localhost:11434/v1
 AI_MODEL=qwen2.5-coder:7b
 AI_API_KEY=local
+~~~
 
 
 For Docker, use:
 
-env
+~~~bash
 AI_BASE_URL=http://host.docker.internal:11434/v1
+~~~
 
 
 The exact model and available resources depend on your hardware.
@@ -429,11 +450,12 @@ The exact model and available resources depend on your hardware.
 
 Configure a compatible provider:
 
-env
+~~~bash
 AI_PROVIDER=openai-compatible
 AI_BASE_URL=https://YOUR_PROVIDER/v1
 AI_MODEL=YOUR_MODEL_NAME
 AI_API_KEY=YOUR_API_KEY
+~~~
 
 
 Use a provider that implements the Chat Completions API.
@@ -527,14 +549,15 @@ Whether you want to fix a bug, improve the UI, add a new AI provider, or introdu
 
 Example:
 
-bash
-git checkout -b feature/my-feature
-
+~~~bash
+git checkout -b feature/my-
+ 
 git add .
 
 git commit -m "feat: add new feature"
 
 git push origin feature/my-feature
+~~~
 
 
 Please include a clear description of your changes in Pull Requests.
