@@ -1,4 +1,5 @@
 <div align="center"> 
+ 
 ## 🧠 DevMind AI 2.0
  
 Your AI-Powered Software Engineering Assistant
