@@ -530,6 +530,7 @@ The following roadmap describes planned development, not features already comple
 - Documentation generation
 - Test generation suggestions
 - Architecture review
+  
 **Version 2.1**
 - Improved repository indexing
 - Better code context retrieval
@@ -537,6 +538,7 @@ The following roadmap describes planned development, not features already comple
 - Export reports as Markdown
 - More detailed project statistics
 - Improved security and authentication
+  
 **Version 3.0**
 - AI Pull Request Reviewer
 - GitHub integration and webhooks
