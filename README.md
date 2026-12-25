@@ -146,24 +146,27 @@ A dark-themed web interface designed for everyday development workflows.
  
 
 # 🛠️ Technology Stack
-*Frontend*
+**Frontend**
 - Next.js 15
 - React 19
 - TypeScript
 - Tailwind CSS
 - Lucide Icons
 - React Markdown
-*Backend*
+  
+**Backend**
 - Python 3.12
 - FastAPI
 - Pydantic
 - HTTPX
 - SQLite
-*AI Infrastructure*
+  
+**AI Infrastructure**
 - Ollama
 - OpenAI-compatible Chat Completions API
 - Configurable AI models
-*Deployment*
+  
+**Deployment**
 - Docker
 - Docker Compose
 - Local development environment
