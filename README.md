@@ -246,7 +246,7 @@ Before installing DevMind AI, make sure you have:
 - Docker	Optional
 - Ollama	Optional
 
-[!NOTE] 
+>[!NOTE] 
 >An AI provider must be configured before running AI analysis.
 
 # ⚡ Installation
