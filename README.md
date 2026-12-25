@@ -133,9 +133,8 @@ A dark-themed web interface designed for everyday development workflows.
 
 # 🖥️ Screenshots
 
-Dashboard	Project Management
- 
-AI Analysis	Settings
+ <img width="1345" height="636" alt="68" src="https://github.com/user-attachments/assets/d407d90e-cbc1-4d05-a340-702fd6dd9c8d" />
+
  
 
 # 🛠️ Technology Stack
