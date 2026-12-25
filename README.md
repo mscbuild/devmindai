@@ -238,13 +238,13 @@ devmind-ai/
 
 Before installing DevMind AI, make sure you have:
 
-Requirement	Version
-Python	3.12+
-Node.js	22+
-npm	10+
-Git	Latest stable
-Docker	Optional
-Ollama	Optional
+- Requirement	Version
+- Python	3.12+
+- Node.js	22+
+- npm	10+
+- Git	Latest stable
+- Docker	Optional
+- Ollama	Optional
 
 An AI provider must be configured before running AI analysis.
 
