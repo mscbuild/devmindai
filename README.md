@@ -4,9 +4,9 @@
  
 # Your AI-Powered Software Engineering Assistant
  ![](https://komarev.com/ghpvc/?username=mscbuild) 
- ![](https://img.shields.io/github/license/mscbuild/workflow-n8n) 
+ ![](https://img.shields.io/github/license/mscbuild/devmindai) 
  ![](https://img.shields.io/badge/PRs-Welcome-green)
- ![](https://img.shields.io/github/languages/code-size/mscbuild/workflow-n8n)
+ ![](https://img.shields.io/github/languages/code-size/mscbuild/devmindai)
 ![](https://img.shields.io/badge/code%20style-python-green)
 ![](https://img.shields.io/github/stars/mscbuild)
 ![](https://img.shields.io/badge/Topic-Github-lighred)
@@ -586,7 +586,7 @@ The goal is to give developers better tools, better insights, and more control o
 
 ## 📜 License
 
-DevMind AI is released under the MIT License.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 See LICENSE for details.
 
@@ -614,3 +614,6 @@ Made for developers, by developers.
 
 </p>
 
+<!--
+keywords: ai workflows, ai automation, ai examples, ai templates, no-code automation, ai bot workflows, openai, webhook automation, ai development, claude, gemini, script, python, ai powered
+-->
