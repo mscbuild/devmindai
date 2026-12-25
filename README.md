@@ -515,7 +515,7 @@ Important security considerations:
 
 DevMind AI does not execute generated code or tests automatically in its current implementation.
 
-## 🗺️ Roadmap
+## 🗺️Roadmap
 
 The following roadmap describes planned development, not features already completed.
 
