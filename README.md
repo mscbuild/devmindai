@@ -122,10 +122,10 @@ Import public GitHub repositories directly into your workspace.
 
 Choose the AI infrastructure that works best for your environment.
 
-Provider	Description
-Ollama	Run AI models locally
-OpenAI-compatible API	Connect supported remote or self-hosted APIs
-Custom model endpoints	Configure compatible API endpoints
+- Provider	Description
+- Ollama	Run AI models locally
+- OpenAI-compatible API	Connect supported remote or self-hosted APIs
+- Custom model endpoints	Configure compatible API endpoints
 
 You control the provider, model, and connection settings.
 
